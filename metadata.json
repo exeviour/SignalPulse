@@ -1,0 +1,6 @@
+{
+  "name": "ExtrovertVIX",
+  "description": "Precision trading signals, custom MT5 spike indicators, mentorship, and low-latency VPS hosting for Forex and Volatility Indices traders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
