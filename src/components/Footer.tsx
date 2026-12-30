@@ -1,4 +1,5 @@
 import { EXTERNAL_LINKS, PageRoute } from '../data/extrovertData';
+import { PWAInstallButton } from './PWAInstallControls';
 
 interface FooterProps {
   onNavigate: (route: PageRoute) => void;
@@ -21,6 +22,9 @@ export function Footer({ onNavigate }: FooterProps) {
               Precision trading, consistent income. Signals, custom MT5 spike indicators, mentorship,
               and VPS infrastructure for Forex &amp; Volatility Indices traders.
             </p>
+            <div className="mt-5">
+              <PWAInstallButton variant="inline" />
+            </div>
           </div>
 
           <div className="md:col-span-3">

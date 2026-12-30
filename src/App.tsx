@@ -4,6 +4,7 @@ import { CartDrawer } from './components/CartDrawer';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HomeView } from './components/HomeView';
+import { OfflineIndicator, PWAInstallButton } from './components/PWAInstallControls';
 import {
   AboutView,
   ContactView,
@@ -85,6 +86,9 @@ export default function App() {
         onRemoveItem={handleRemoveItem}
         onClearCart={handleClearCart}
       />
+
+      <OfflineIndicator />
+      <PWAInstallButton variant="floating" />
 
       {/* Compact floating Telegram shortcut */}
       <a

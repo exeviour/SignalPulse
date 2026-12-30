@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { PageRoute } from '../data/extrovertData';
+import { PWAInstallButton } from './PWAInstallControls';
 
 interface HeaderProps {
   activeRoute: PageRoute;
@@ -126,6 +127,9 @@ export function Header({ activeRoute, onNavigate, cartCount, onOpenCart }: Heade
             >
               {cartCount > 0 ? `Review Order (${cartCount})` : 'Join Premium'}
             </button>
+            <div className="pt-1">
+              <PWAInstallButton variant="inline" />
+            </div>
           </nav>
         </div>
       )}
